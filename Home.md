@@ -34,7 +34,10 @@ Obs: sempre que você abre o FXMLDocument.fxml dentro do NetBeans ele abre no Ja
 
 [Documentação em Inglês](https://docs.oracle.com/javase/8/javafx/api/toc.htm)
 
-Comparação sobre a evolução do Java AWT até o JavaFX:
+### Comparação sobre a evolução do Java AWT até o JavaFX:
+
 Java AWT: deixava que o próprio sistema operacional mostrasse os componente, por exemplo, um botão era diferente do windows para o linux.
+
 Java Swing: Entrou para corrigir o erro do AWT que foi mencionado acima.
+
 JavaFX: Segundo a Oracle o javaFX chegou para revolucionar, pois uma aplicação feita com o javaFX funciona tanto em desktops quanto em celulares, navegadores, blu rays, video games e até mesmo em sistemas de tvs interativas.
