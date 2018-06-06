@@ -21,9 +21,11 @@ O JavaFX é uma plataforma adicional de software que expande o poder do Java, pe
 * Ultima versão Java JDK 8 (Que inclua o JavaFX 8).
 * Scene Builder 2.0 ou posterior.
 
-### **Tutorial de instalação, configuração(Netbeans) e apresentação do projeto:**
+### **Vídeo Tutorial de instalação, configuração(Netbeans) e apresentação do projeto:**
 
 [Instalação e configuração](https://www.youtube.com/watch?v=z3dkbpDDTM0&feature=youtu.be)
+
+[Apresentação do Projeto](https://www.youtube.com/watch?v=h9IGP1kH4eU&feature=youtu.be)
 
 ### **Rodando o Projeto:**
 
